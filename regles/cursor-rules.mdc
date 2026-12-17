@@ -1,0 +1,35 @@
+---
+description: Règles du projet {{nom}} pour l'agent Cursor
+globs:
+alwaysApply: true
+---
+
+<!--
+Modèle de règle Cursor, à placer dans .cursor/rules/projet.mdc.
+On peut créer d'autres fichiers .mdc avec des "globs" (ex. "src/api/**") pour des règles
+qui ne s'appliquent qu'à une partie du code.
+-->
+
+# Projet {{nom}}
+
+{{À quoi sert l'application, pour qui. Stack : langage, framework, base de données.}}
+
+## Commandes
+- Tests : `{{commande}}` (doivent rester verts)
+- Lancement : `{{commande}}`
+
+## Règles métier à ne jamais casser
+- {{règle 1}}
+- {{règle 2}}
+
+## Sécurité
+- Valider toutes les saisies côté serveur ; requêtes SQL paramétrées.
+- Vérifier les droits d'accès sur chaque route.
+- Aucun secret dans le code ni dans les logs.
+
+## Façon de travailler
+- Lire le code concerné et ses tests avant de modifier.
+- Une tâche à la fois, la plus petite modification possible.
+- Traiter les cas limites : vide, zéro, seuils, doublons, données mal formées.
+- Un test pour chaque correction ; lancer toute la suite et montrer le résultat.
+- En cas de doute sur une règle métier : demander, ne pas deviner.
